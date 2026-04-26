@@ -4,7 +4,7 @@ A stunning, premium, and fully responsive student feedback form built with HTML,
 
 ## Preview
 
-![Student Feedback Form UI](preview.png)
+![Student Feedback Form UI](preview.bmp)
 
 ## Features
 
@@ -37,7 +37,7 @@ A stunning, premium, and fully responsive student feedback form built with HTML,
    docker build -t student-feedback-app .
    ```
    **Screenshot: Docker Build Output**
-   ![Docker build output](docker-build.png)
+   ![Docker build output](docker-build.bmp)
 
 4. Run the Docker container:
    ```bash
@@ -47,12 +47,12 @@ A stunning, premium, and fully responsive student feedback form built with HTML,
 5. You can verify the container is running by typing `docker ps` in your terminal:
    
    **Screenshot: Docker PS Output**
-   ![Terminal output showing docker ps](docker-ps.png)
+   ![Terminal output showing docker ps](docker-ps.bmp)
 
 6. You can also view and manage your running container in **Docker Desktop**:
 
    **Screenshot: Running Container in Docker Desktop**
-   ![Docker Desktop running container](docker-desktop.png)
+   ![Docker Desktop running container](docker-desktop.bmp)
 
 7. Open your web browser and navigate to `http://localhost:8080`.
 
