@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feedback</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+    
+    <div class="container">
+        <div class="form-wrapper">
+            <div class="form-header">
+                <h2><i class="fa-solid fa-graduation-cap"></i> Student Feedback</h2>
+                <p>We value your thoughts! Help us improve your learning experience.</p>
+            </div>
+            
+            <form id="feedbackForm">
+                <div class="input-group">
+                    <label for="studentName">Full Name</label>
+                    <div class="input-wrapper">
+                        <i class="fa-regular fa-user"></i>
+                        <input type="text" id="studentName" placeholder="e.g. John Doe" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="course">Course / Subject</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-book"></i>
+                        <select id="course" required>
+                            <option value="" disabled selected>Select a course</option>
+                            <option value="math">Advanced Mathematics</option>
+                            <option value="cs">Computer Science 101</option>
+                            <option value="physics">Quantum Physics</option>
+                            <option value="literature">World Literature</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group rating-group">
+                    <label>Overall Experience</label>
+                    <div class="star-rating">
+                        <input type="radio" id="star5" name="rating" value="5" /><label for="star5" title="5 stars"><i class="fa-solid fa-star"></i></label>
+                        <input type="radio" id="star4" name="rating" value="4" /><label for="star4" title="4 stars"><i class="fa-solid fa-star"></i></label>
+                        <input type="radio" id="star3" name="rating" value="3" /><label for="star3" title="3 stars"><i class="fa-solid fa-star"></i></label>
+                        <input type="radio" id="star2" name="rating" value="2" /><label for="star2" title="2 stars"><i class="fa-solid fa-star"></i></label>
+                        <input type="radio" id="star1" name="rating" value="1" /><label for="star1" title="1 star"><i class="fa-solid fa-star"></i></label>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="comments">Additional Comments</label>
+                    <div class="input-wrapper textarea-wrapper">
+                        <i class="fa-regular fa-comment-dots"></i>
+                        <textarea id="comments" rows="4" placeholder="Tell us what you liked or how we can improve..."></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span>Submit Feedback</span>
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+
+            <div class="success-message" id="successMessage">
+                <div class="success-icon">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <h3>Thank You!</h3>
+                <p>Your feedback has been successfully submitted.</p>
+                <button id="resetBtn" class="reset-btn">Submit Another Response</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
